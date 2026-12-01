@@ -1,7 +1,0 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>دليل النخيل</title>
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="دليل النخيل">
-<meta property="og:title" content="دليل النخيل">
-<meta property="og:url" content="https://ahmadfathy1001-bot.github.io/dalil-alnakhil/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"دليل النخيل","alternateName":"Dalil Al-Nakhil","url":"https://ahmadfathy1001-bot.github.io/dalil-alnakhil/"}</script>
-</head><body><script>fetch('index-html.txt').then(function(r){return r.text()}).then(function(t){document.open();document.write(t);document.close()})</script></body></html>
